@@ -1,3 +1,5 @@
+v1.0.0
+
 Tools Used:
 
 * Android Studio r1.2.1
